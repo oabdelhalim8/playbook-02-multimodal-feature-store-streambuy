@@ -1,3 +1,9 @@
+## Engineering Portfolio
+
+I reproduced the StreamBuy feature store in GitHub Codespaces, measured its embedding behavior, and verified ingestion and vector search through the API.
+
+[View the engineering portfolio log](PORTFOLIO_LOG.md)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/header-dark.png">
   <img src="docs/img/header-light.png" alt="Playbook 02 of 12, Chapter 2 of Data Engineering for Multimodal AI. Build: a multimodal feature store. Data: photos, reviews and video." width="100%">
